@@ -8,9 +8,9 @@ So, install OpenSSH Server in WM1 and OpenSSH Client in WM2 (To do so you have t
 
 Generating SSH keys in WM2 (host).
 
-\`\`\`bash
+```bash
 ssh-keygen -t ed25519 -C '[email address]'
-\`\`\`
+```
 
 by executing this command, 2 files will be generated, one with .pub extension and other with no extension
 
@@ -19,20 +19,20 @@ by executing this command, 2 files will be generated, one with .pub extension an
 
 **Step2:**
 
-Copy the .pub file from WM2 (host) to WM1 (target), this file should be stored in \`~/.ssh/\` folder in WM1.
+Copy the .pub file from WM2 (host) to WM1 (target), this file should be stored in `~/.ssh/` folder in WM1.
 
 **Step3:**
 
 Now, everything is set, try logging in to WM1 from WM2.
 
-\`\`\`bash
+```bash
 ssh [user username of pc2]@[ip address of pc2]
-\`\`\`
+```
 
 example:
 
-\`\`\`bash
+```bash
 ssh user@192.168.14.5
-\`\`\`
+```
 
 Now, you can access shell of WM1 (target) from WM2 (host) without any password.

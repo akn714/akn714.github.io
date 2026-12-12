@@ -1,6 +1,6 @@
 Git is a version control system, it basically means that it is a tool that is used in development to store your project file and folders safely and securely.
 
-Before getting started, let’s install Git in your laptop.
+Before getting started, let's install Git in your laptop.
 
 Step1: Download the Git from [this](https://git-scm.com/downloads) website according to your Operating System.
 
@@ -35,7 +35,7 @@ Your git is now configured. You are now good to go!
 
 ### **Getting started with Git**
 
-Let’s say you already have a project. let’s use Git on it.
+Let's say you already have a project. let's use Git on it.
 
 First, open your terminal and navigate to your project and initialize Git in it through the below command.
 

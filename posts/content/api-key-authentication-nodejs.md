@@ -189,13 +189,13 @@ app.listen(PORT, IP, () => {
 
 1.  start the server
 
-```
+```bash
 node index.js
 ```
 
 2. Go to terminal and try to make a GET request to `/secure-data`route using ‘curl’
 
-```
+```bash
 curl -X GET http://localhost:3000/secure-data
 ```
 
@@ -203,26 +203,26 @@ you will get an error message `{“error”:”Invalid or missing API key”}` .
 
 3. Generate an API key.
 
-```
+```bash
 curl -X GET http://localhost:3000/get-key -H "Content-Type: application/json" -d '{"name": "Bob"}'
 ```
 
 an API key for user ‘Bob’ will be generated
 
-```
+```bash
 
 {"api-key":"4e751556a3"}
 ```
 
 4. Now, try to access the `/secure-data` route with this API key.
 
-```
+```bash
 curl -X GET http://localhost:3000/secure-data -H "Authorization: 4e751556a3"
 ```
 
 you will now get access to the secure route
 
-```
+```bash
 {"message":"This is secure data.","user":{"userId":2,"name": "Bob"}}
 ```
 

@@ -1,0 +1,203 @@
+[
+  {
+    "title": "NYX — Screen Aware AI Agent",
+    "year": 2025,
+    "description": "A screen-aware AI assistant capable of analyzing on-screen content using OCR and providing context-aware assistance through voice and command-line interactions to improve developer productivity.",
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "AI Agent",
+      "Computer Vision",
+      "OCR",
+      "OpenCV",
+      "Voice AI",
+      "Python"
+    ],
+    "github": "https://github.com/akn714/nyx",
+    "featured": true
+  },
+  {
+    "title": "Rocket07 — Online Delivery Service System",
+    "year": 2026,
+    "description": "A full-stack delivery management platform featuring FastAPI backend, Supabase PostgreSQL database, and Telegram Bot integration for real-time order notifications, tracking, and workflow automation.",
+    "categories": [
+      "fullstack"
+    ],
+    "tags": [
+      "Full Stack",
+      "FastAPI",
+      "PostgreSQL",
+      "Supabase",
+      "Telegram Bot"
+    ],
+    "github": "https://github.com/akn714/online_delivery_system",
+    "live": "https://rocket07.in/",
+    "featured": true
+  },
+  {
+    "title": "ML-Based Web Application Firewall",
+    "year": 2025,
+    "description": "A machine learning-powered Web Application Firewall that detects malicious HTTP requests including SQL Injection and XSS attacks using feature engineering and Logistic Regression models for real-time threat detection.",
+    "categories": [
+      "security",
+      "ai"
+    ],
+    "tags": [
+      "AI/ML",
+      "Cybersecurity",
+      "NLP",
+      "Scikit-Learn",
+      "Pandas",
+      "Python"
+    ],
+    "github": "https://github.com/akn714/ML-Based-WAF",
+    "featured": true
+  },
+  {
+    "title": "V-Doc — Virtual Doctor",
+    "year": 2023,
+    "description": "An AI assistant leveraging medication data to suggest appropriate treatments for various diseases and injuries, balancing efficacy with safety in its recommendations.",
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "AI/ML",
+      "RAG",
+      "LangChain",
+      "OpenAI",
+      "Pinecone",
+      "Healthcare AI"
+    ],
+    "github": "https://github.com/akn714/V-Doc"
+  },
+  {
+    "title": "Student Dashboard",
+    "year": 2025,
+    "description": "A web application featuring an interactive student dashboard, designed for engaging and streamlined access to educational resources and tools.",
+    "categories": [
+      "fullstack"
+    ],
+    "tags": [
+      "Full Stack",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Dashboard"
+    ],
+    "github": "https://github.com/akn714/Student-Dashboard"
+  },
+  {
+    "title": "Discord AI Bot",
+    "year": 2023,
+    "description": "A custom-trained Discord AI bot, seamlessly integrating ChatGPT with RAG, tailored to your data for enriched, contextually relevant interactions and responses.",
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "AI/ML",
+      "RAG",
+      "OpenAI",
+      "LangChain",
+      "Pinecone",
+      "Discord Bot"
+    ],
+    "github": "https://github.com/akn714/Discord-AI-Bot"
+  },
+  {
+    "title": "COLX — College OLX",
+    "year": 2025,
+    "description": "College OLX, A versatile college platform akin to OLX, enabling trade of second-hand items, lost and found posts, and maintenance requests.",
+    "categories": [
+      "fullstack"
+    ],
+    "tags": [
+      "Full Stack",
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Marketplace"
+    ],
+    "github": "https://github.com/akn714/colx",
+    "live": "https://colx.vercel.app"
+  },
+  {
+    "title": "Chat Room",
+    "year": 2023,
+    "description": "A dynamic real-time chat app for instant messaging and seamless communication.",
+    "categories": [
+      "fullstack"
+    ],
+    "tags": [
+      "Full Stack",
+      "Socket.IO",
+      "Real Time",
+      "Node.js",
+      "Chat App"
+    ],
+    "github": "https://github.com/akn714/chat-room"
+  },
+  {
+    "title": "YouTube Ad Skipper",
+    "year": 2023,
+    "description": "A Chrome extension designed to effectively bypass YouTube ads, enhancing your video-watching experience without interruptions.",
+    "categories": [
+      "other"
+    ],
+    "tags": [
+      "Chrome Extension",
+      "JavaScript",
+      "Browser Automation",
+      "Web Extension"
+    ],
+    "github": "https://github.com/akn714/YT-Ad-Skipper"
+  },
+  {
+    "title": "Trash N Treasure",
+    "year": 2025,
+    "description": "A web portal bridging communities and recycling industries, facilitating efficient waste management and promoting environmental sustainability.",
+    "categories": [
+      "fullstack"
+    ],
+    "tags": [
+      "Full Stack",
+      "Node.js",
+      "MongoDB",
+      "Socket.IO",
+      "Sustainability"
+    ],
+    "github": "https://github.com/akn714/Trash-n-Treasure"
+  },
+  {
+    "title": "TelegramGPT",
+    "year": 2023,
+    "description": "An AI assistant for Telegram, utilizing the Retrieval-Augmented Generation (RAG) model, trained on custom data for enhanced, context-aware responses.",
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "AI/ML",
+      "RAG",
+      "OpenAI",
+      "LangChain",
+      "Pinecone",
+      "Telegram Bot"
+    ],
+    "github": "https://github.com/akn714/TelegramGPT"
+  },
+  {
+    "title": "AstroBeats",
+    "year": 2023,
+    "description": "Dive into the cosmos of sound with \"AstroBeats\", a sleek music website clone offering celestial playlists and personalized music recommendations.",
+    "categories": [
+      "other"
+    ],
+    "tags": [
+      "Frontend",
+      "Music App",
+      "JavaScript"
+    ],
+    "github": "https://github.com/akn714/astrobeats"
+  }
+]

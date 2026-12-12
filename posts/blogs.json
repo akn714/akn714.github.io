@@ -1,36 +1,140 @@
 {
   "blogs": [
     {
+      "id": "learn-any-tech-in-1-week",
+      "title": "Learn any tech in one week",
+      "date": "2026-06-12",
+      "category": "Learning",
+      "excerpt": "A project-first approach to learning a new technology: pick a small build, focus on the essentials, and ship it.",
+      "file": "learn-any-tech-in-1-week.md"
+    },
+    {
+      "id": "server-scaling",
+      "title": "Scaling a Backend to Serve Millions of Users",
+      "date": "2026-06-10",
+      "category": "Backend",
+      "excerpt": "From a single server to read replicas, load balancers, caching, and event queues: how a backend grows with demand.",
+      "file": "server-scaling.md"
+    },
+    {
+      "id": "python-notes",
+      "title": "Python Notes",
+      "date": "2026-06-01",
+      "category": "Programming",
+      "excerpt": "Full python revision notes from basics to advanced concepts.",
+      "file": "python-notes.md"
+    },
+    {
+      "id": "convert-phone-into-home-lab",
+      "title": "Convert Old Phone into Home Lab",
+      "date": "2026-02-02",
+      "category": "Linux",
+      "excerpt": "A step-by-step guide to repurpose your old smartphone into a functional home lab for learning and experimentation.",
+      "file": "convert-phone-into-home-lab.md"
+    },
+    {
+      "id": "gate-overview",
+      "title": "GATE Overview",
+      "date": "2026-02-01",
+      "category": "Learning",
+      "excerpt": "An overview of the Graduate Aptitude Test in Engineering (GATE) exam, its structure, and preparation tips.",
+      "file": "gate-overview.md"
+    },
+    {
+      "id": "nlp-zero-to-hero",
+      "title": "NLP: Zero to Hero",
+      "date": "2026-01-29",
+      "category": "AI / ML",
+      "excerpt": "A comprehensive guide to mastering Natural Language Processing from basics to advanced concepts.",
+      "file": "nlp-zero-to-hero.md"
+    },
+    {
+      "id": "text-preprocessing-nlp",
+      "title": "Text Preprocessing in NLP",
+      "date": "2026-01-19",
+      "category": "AI / ML",
+      "excerpt": "Notes on preparing text for machine learning, from one-hot encoding and bag of words to TF-IDF and Word2Vec.",
+      "file": "text-preprocessing-nlp.md"
+    },
+    {
+      "id": "bag-of-words-nlp",
+      "title": "Bag of Words in NLP",
+      "date": "2025-11-18",
+      "category": "AI / ML",
+      "excerpt": "Bag of Words (BoW) is a simple and commonly used technique in Natural Language Processing (NLP) for text representation.",
+      "file": "bag-of-words-nlp.md"
+    },
+    {
+      "id": "osi-model-deep-dive",
+      "title": "OSI Model Deep Dive",
+      "date": "2025-07-04",
+      "category": "Networking",
+      "excerpt": "A detailed breakdown of the OSI model with real data flow and device roles.",
+      "file": "osi-model-deep-dive.md"
+    },
+    {
       "id": "ai-doctor",
       "title": "How I Built an AI Doctor Using RAG",
-      "date": "Jan 10, 2025",
-      "readTime": "8 min read",
+      "date": "2025-01-10",
+      "category": "AI / ML",
       "excerpt": "A deep dive into building V-Doc using LangChain, Pinecone, and real-world medical datasets while maintaining safety.",
       "file": "ai-doctor.md"
     },
     {
+      "id": "guide-for-github-contribution",
+      "title": "A Guide for GitHub Contributions",
+      "date": "2024-12-30",
+      "category": "Developer tools",
+      "excerpt": "A step-by-step guide to contribute to open source projects on GitHub.",
+      "file": "guide-for-github-contribution.md"
+    },
+    {
+      "id": "api-key-authentication-nodejs",
+      "title": "API Key Authentication in Node.js",
+      "date": "2024-12-23",
+      "category": "Security",
+      "excerpt": "A step-by-step guide to implementing API Key authentication for securing your Node.js APIs.",
+      "file": "api-key-authentication-nodejs.md"
+    },
+    {
       "id": "linux-guide",
       "title": "Why Every Developer Should Use Linux",
-      "date": "Dec 22, 2024",
-      "readTime": "6 min read",
+      "date": "2024-12-22",
+      "category": "Linux",
       "excerpt": "From performance to customization — why Linux is still the best OS for developers and hackers.",
       "file": "linux-guide.md"
     },
     {
+      "id": "connect-two-machine-using-ssh",
+      "title": "Connect Two Machines Using SSH",
+      "date": "2024-12-16",
+      "category": "Networking",
+      "excerpt": "A step-by-step guide to securely connect two machines using SSH protocol.",
+      "file": "connect-two-machine-using-ssh.md"
+    },
+    {
+      "id": "git-for-beginners",
+      "title": "Git for Beginners",
+      "date": "2024-12-16",
+      "category": "Developer tools",
+      "excerpt": "A basic guide to get started with Git for version control.",
+      "file": "git-for-beginners.md"
+    },
+    {
       "id": "discord-bot",
       "title": "Building a Discord AI Bot with Custom Data",
-      "date": "Nov 30, 2024",
-      "readTime": "7 min read",
+      "date": "2024-11-30",
+      "category": "AI / ML",
       "excerpt": "Step-by-step process of integrating ChatGPT with RAG inside a Discord bot.",
       "file": "discord-bot.md"
     },
     {
-      "id": "fullstack-journey",
-      "title": "My Journey into Full Stack Development",
-      "date": "Oct 12, 2024",
-      "readTime": "10 min read",
-      "excerpt": "Lessons learned from frontend failures to backend scaling challenges.",
-      "file": "fullstack-journey.md"
+      "id": "custom-linux-command",
+      "title": "Create a Custom Command in Linux/Bash",
+      "date": "2024-04-28",
+      "category": "Linux",
+      "excerpt": "A quick guide on how to create your own custom commands in Linux using bash scripting.",
+      "file": "custom-linux-command.md"
     }
   ]
 }

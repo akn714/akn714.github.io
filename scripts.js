@@ -1,100 +1,94 @@
-document.addEventListener('DOMContentLoaded', function() {
-    const burger = document.querySelector('.burger input');
-    const nav = document.querySelector('nav');
-    const navLinks = document.querySelectorAll('nav ul li a');
+(() => {
+  if (document.body.dataset.page === 'home') {
+    const legacySections = new Map([
+      ['#about', 'about/'], ['#education', 'education/'], ['#experience', 'experience/'],
+      ['#project', 'projects/'], ['#projects', 'projects/'], ['#contact', 'contact/'],
+    ]);
+    const followLegacyLink = () => {
+      const route = legacySections.get(location.hash);
+      if (route) location.replace(new URL(route, location.href));
+    };
+    followLegacyLink();
+    addEventListener('hashchange', followLegacyLink);
+  }
 
-    burger.addEventListener('change', () => {
-        nav.classList.toggle('active');
+  const root = document.documentElement;
+  const themeButton = document.querySelector('[data-theme-toggle]');
+  const color = document.querySelector('meta[name="theme-color"]');
+  const setTheme = (theme) => {
+    root.dataset.theme = theme;
+    themeButton.setAttribute('aria-label', `Switch to ${theme === 'light' ? 'dark' : 'light'} theme`);
+    color.content = theme === 'light' ? '#f4f4ec' : '#0b0f0d';
+  };
+  setTheme(root.dataset.theme);
+  themeButton.hidden = false;
+  themeButton.addEventListener('click', () => {
+    const theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+    setTheme(theme);
+    try { localStorage.setItem('theme', theme); } catch { /* The current page still switches theme. */ }
+  });
 
-        // Animate links
-        navLinks.forEach((link, index) => {
-            if (link.style.animation) {
-                link.style.animation = '';
-            } else {
-                link.style.animation = `navLinkFade 0.5s ease forwards ${index / 7 + 0.3}s`;
-            }
-        });
-    });
-
-    // Close nav when a link is clicked on mobile
-    navLinks.forEach(link => {
-        link.addEventListener('click', () => {
-            if (window.innerWidth <= 768) {
-                nav.classList.remove('active');
-                burger.checked = false;
-                navLinks.forEach(link => {
-                    link.style.animation = '';
-                });
-            }
-        });
-    });
-
-    // Smooth scrolling for navigation links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            e.preventDefault();
-
-            document.querySelector(this.getAttribute('href')).scrollIntoView({
-                behavior: 'smooth'
-            });
-        });
-    });
-
-    // Add active class to navigation links on scroll
-    window.addEventListener('scroll', () => {
-        let current = '';
-        const sections = document.querySelectorAll('section');
-        const navLinks = document.querySelectorAll('.sidebar ul li a');
-
-        sections.forEach(section => {
-            const sectionTop = section.offsetTop;
-            if (pageYOffset >= sectionTop - 60) {
-                current = section.getAttribute('id');
-            }
-        });
-
-        navLinks.forEach(link => {
-            link.classList.remove('active');
-            if (link.getAttribute('href').substring(1) === current) {
-                link.classList.add('active');
-            }
-        });
-    });
-});
-
-let footer = document.getElementsByTagName('footer')[0];
-let d = new Date();
-footer.innerHTML = `&copy; ${d.getFullYear()} | Kernel Loaded | Debug mode: OFF`;
-
-// Theme toggle (start)
-const toggle = document.getElementById("theme-toggle");
-toggle.addEventListener("click", () => {
-    const current = document.documentElement.getAttribute("data-theme");
-    document.documentElement.setAttribute(
-        "data-theme",
-        current === "dark" ? "light" : "dark"
-    );
-    if (current === "dark") {
-        localStorage.setItem("theme", "light");
-        toggle.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon h-5 w-5"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>`;
-    } else {
-        localStorage.setItem("theme", "dark");
-        toggle.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun h-5 w-5"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>`;
+  const header = document.querySelector('[data-site-header]');
+  const menu = header.querySelector('[data-menu-toggle]');
+  const mobile = matchMedia('(max-width: 66rem)');
+  const setMenu = (open) => {
+    header.classList.toggle('menu-expanded', open);
+    menu.setAttribute('aria-expanded', String(open));
+    menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+  header.classList.add('has-menu');
+  menu.hidden = false;
+  menu.addEventListener('click', () => {
+    const open = menu.getAttribute('aria-expanded') !== 'true';
+    setMenu(open);
+    if (open) header.querySelector('.site-nav a').focus();
+  });
+  mobile.addEventListener('change', () => setMenu(false));
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+      setMenu(false);
+      menu.focus();
     }
-});
+  });
+  document.addEventListener('click', (event) => {
+    if (!header.contains(event.target) || event.target.closest('.site-nav a')) setMenu(false);
+  });
+  header.addEventListener('focusout', (event) => {
+    if (event.relatedTarget && !header.contains(event.relatedTarget)) setMenu(false);
+  });
 
-// change theme to light
-if (!localStorage.getItem("theme")) {
-    localStorage.setItem("theme", "dark");
-    document.documentElement.setAttribute("data-theme", "dark");
-}
-const current = document.documentElement.getAttribute("data-theme");
-if (localStorage.getItem("theme") === "dark") {
-    document.documentElement.setAttribute("data-theme", "dark");
-    toggle.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun h-5 w-5"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>`;
-} else {
-    document.documentElement.setAttribute("data-theme", "light");
-    toggle.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon h-5 w-5"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>`;
-}
+  const filters = document.querySelector('[data-project-filters]');
+  if (filters) {
+    const buttons = [...filters.querySelectorAll('[data-filter]')];
+    const projects = [...document.querySelectorAll('[data-categories]')];
+    const status = document.querySelector('[data-project-count]');
+    filters.hidden = false;
+    for (const button of buttons) {
+      button.addEventListener('click', () => {
+        const category = button.dataset.filter;
+        for (const choice of buttons) choice.setAttribute('aria-pressed', String(choice === button));
+        let visible = 0;
+        for (const project of projects) {
+          project.hidden = category !== 'all' && !project.dataset.categories.split(' ').includes(category);
+          if (!project.hidden) visible++;
+        }
+        status.textContent = `Showing ${visible} of ${projects.length} projects`;
+      });
+    }
+  }
 
-// Theme toggle (end)
+  const copyButton = document.querySelector('[data-copy-email]');
+  if (copyButton && navigator.clipboard?.writeText) {
+    const email = document.querySelector('[data-email]');
+    const status = document.querySelector('[data-copy-status]');
+    copyButton.hidden = false;
+    copyButton.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(email.textContent.trim());
+        status.textContent = 'Email copied.';
+      } catch {
+        status.textContent = 'Could not copy. You can select and copy the address above.';
+      }
+    });
+  }
+})();

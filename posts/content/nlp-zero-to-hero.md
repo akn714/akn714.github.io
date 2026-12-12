@@ -295,12 +295,6 @@ TF-IDF or  is the 3rd technique in NLP to convert words into vectors. TF-IDF imp
 
 ![image](./content/images/tf-idf.png)
 
-| $$ \text{Term Frequency} = \frac{\text{Number of repeated occurrences of the word}}{\text{Total number of words in the sentence}} $$ |
-| ------------------------------------------------------------------------------------------------------------------------------------ |
-| $$ \text{IDF} = \log_c \left( \frac{\text{no. of sentences}}{\text{no. of sentences containing the word}} \right) $$                 |
-| $$ TF-IDF = TF \times IDF $$                                                                                                         |
-
-
 | **Advantages**                 | **Disadvantages**    |
 | ------------------------------ | -------------------- |
 | 1. Intutive                    | 1. Sparcity          |
@@ -379,14 +373,14 @@ The vanishing gradient problem is when training signals (gradients) become tiny
 	- Language Translation
 	- Question Answering
 	- Chatbots
-![types of rnn](./content/images/types-of-rnn.png)
 
+![types of rnn](./content/images/types-of-rnn.png)
 
 ---
 
 ### LSTM RNN
 
-![lstm rnn](./images/content/lstm-rnn-neuron.png)
+![lstm rnn](./content/images/lstm-rnn-neuron.png)
 
 LSTMs solve RNN limitations using gates:
 

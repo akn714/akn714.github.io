@@ -1,4 +1,3 @@
-
 If you want to **learn a new technology in ~1 week**, the key is **focused, project-driven learning** rather than trying to understand everything. Most good engineers follow a fast-learning loop like this:
 
 ## 1. Understand the Big Picture (2–3 hours)

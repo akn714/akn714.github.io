@@ -48,10 +48,10 @@ function hello(){
 Now, we can access the above example function in terminal by typing the below command
 
 ```bash
-[foo@parrot]─[~/Desktop/coding/github] $hello
+[foo@parrot]─[~/coding] $hello
 
 # output
-[foo@parrot]─[~/Desktop/coding/github]
+[foo@parrot]─[~/coding]
 hello-world
 ```
 
@@ -66,7 +66,7 @@ function hello(){
 }
 
 # output
-[foo@parrot]─[~/Desktop/coding/github] hello bar
+[foo@parrot]─[~/coding] hello bar
 hello again bar
 ```
 
